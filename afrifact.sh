@@ -22,7 +22,7 @@ export HUGGINGFACE_TOKEN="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"
 hf auth login --token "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" --add-to-git-credential
 
 
-batch_size=5
+batch_size=1
 FEWSHOTS=( 0 5 )
 
 MODELS=( "meta-llama/Meta-Llama-3-70B-Instruct" "google/gemma-3-27b-it" "McGill-NLP/AfriqueQwen-14B" "McGill-NLP/AfriqueGemma-12B" )
