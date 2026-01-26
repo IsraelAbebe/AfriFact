@@ -1,4 +1,0 @@
-include: common
-doc_to_text: !function utils.doc_to_text_shona
-doc_to_target: !function utils.doc_to_target_shona
-task: shona_extraction_generation_p1

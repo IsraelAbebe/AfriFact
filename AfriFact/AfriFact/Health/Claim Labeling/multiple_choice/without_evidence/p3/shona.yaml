@@ -1,5 +1,0 @@
-include: common
-doc_to_target: "{{class}}"
-doc_to_text: !function utils.doc_to_text_shona
-doc_to_choice: !function utils.doc_to_choice
-task: shona_labeling_choice_p3

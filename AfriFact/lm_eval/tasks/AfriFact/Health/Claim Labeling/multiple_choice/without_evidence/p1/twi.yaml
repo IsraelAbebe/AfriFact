@@ -1,5 +1,0 @@
-include: common
-doc_to_target: "{{class}}"
-doc_to_text: !function utils.doc_to_text_twi
-doc_to_choice: !function utils.doc_to_choice
-task: twi_labeling_choice_p1

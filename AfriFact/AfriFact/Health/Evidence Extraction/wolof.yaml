@@ -1,4 +1,0 @@
-include: common
-doc_to_text: !function utils.doc_to_text_wolof
-doc_to_target: !function utils.doc_to_target_wolof
-task: wolof_extraction_generation_p1
