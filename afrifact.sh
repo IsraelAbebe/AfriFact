@@ -1,7 +1,7 @@
-cp -r /home/azime/AfriFact/ .
-cd AfriFact/
+cp -r /home/azime/localization-evaluation/ .
+cd localization-evaluation/
 
-export PATH="$HOME/.local/bin:$PATH"
+# export PATH="$HOME/.local/bin:$PATH"
 
 
 new_devices=""
@@ -23,7 +23,7 @@ hf auth login --token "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" --add-to-git-crede
 
 
 batch_size=5
-num_fewshot=0
+FEWSHOTS=( 0 5 )
 
 MODELS=( "meta-llama/Meta-Llama-3-70B-Instruct" "google/gemma-3-27b-it" "McGill-NLP/AfriqueQwen-14B" "McGill-NLP/AfriqueGemma-12B" )
 # "meta-llama/Llama-3.2-1B-Instruct" 
@@ -38,40 +38,44 @@ MODELS=( "meta-llama/Meta-Llama-3-70B-Instruct" "google/gemma-3-27b-it" "McGill-
 LANGUAGES="amharic,english,hausa,swahili,yoruba,zulu,igbo,oromo,shona,twi,wolof"
 
 for MODEL_NAME in "${MODELS[@]}"; do
-        for prompt in p1 p2 p3
-        do
+  for num_fewshot in "${FEWSHOTS[@]}"; do
+    for prompt in p1 p2 p3
+    do
         TASKS=$(echo $LANGUAGES | sed "s/[^,]*/&_labeling_choice_$prompt/g")
         echo $TASKS
         CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES} lm_eval --model hf \
                 --model_args pretrained=$MODEL_NAME,parallelize=True \
                 --tasks $TASKS \
                 --batch_size ${batch_size} \
-                --output_path  afrifact_output/without-evidence/$MODEL_NAME \
+                --output_path  afrifact_output/without-evidence/${num_fewshot}-shot/$MODEL_NAME \
                 --verbosity DEBUG \
                 --num_fewshot ${num_fewshot} \
                 --log_samples \
                 --apply_chat_template
 
         cp -r afrifact_output/ /home/azime/localization-evaluation/.
-        done
+    done
+  done
 done
 
 for MODEL_NAME in "${MODELS[@]}"; do
-        for prompt in p1 p2 p3
-        do
+  for num_fewshot in "${FEWSHOTS[@]}"; do
+    for prompt in p1 p2 p3
+    do
         TASKS=$(echo $LANGUAGES | sed "s/[^,]*/&_labeling_choice_evidence_$prompt/g")
         echo $TASKS
         CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES} lm_eval --model hf \
                 --model_args pretrained=$MODEL_NAME,parallelize=True \
                 --tasks $TASKS \
                 --batch_size ${batch_size} \
-                --output_path  afrifact_output/with-evidence/$MODEL_NAME \
+                --output_path  afrifact_output/with-evidence/${num_fewshot}-shot/$MODEL_NAME \
                 --verbosity DEBUG \
                 --num_fewshot ${num_fewshot} \
                 --log_samples \
                 --apply_chat_template
         cp -r afrifact_output/ /home/azime/localization-evaluation/.
-        done
+    done
+  done
 done
 
 
