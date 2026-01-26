@@ -1,0 +1,4 @@
+include: common
+doc_to_text: !function utils.doc_to_text_igbo
+doc_to_target: !function utils.doc_to_target_igbo
+task: igbo_extraction_generation_p1

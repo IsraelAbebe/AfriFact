@@ -2,28 +2,43 @@ from lm_eval.utils import weighted_f1_score
 
 
 def doc_to_choice(doc):
-    choices = ['supports','refutes','unrelated']
+    choices = ['supports','refutes','Not_Enough_Information']
     return choices
 
 
 def doc_to_text_amharic(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(
@@ -34,23 +49,38 @@ def doc_to_text_amharic(doc):
     return text
 
 def doc_to_text_english(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(
@@ -61,23 +91,38 @@ def doc_to_text_english(doc):
     return text
 
 def doc_to_text_hausa(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(
@@ -88,23 +133,38 @@ def doc_to_text_hausa(doc):
     return text
 
 def doc_to_text_swahili(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(
@@ -115,23 +175,38 @@ def doc_to_text_swahili(doc):
     return text
 
 def doc_to_text_yoruba(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(
@@ -142,23 +217,38 @@ def doc_to_text_yoruba(doc):
     return text
 
 def doc_to_text_zulu(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(
@@ -170,23 +260,38 @@ def doc_to_text_zulu(doc):
 
 
 def doc_to_text_igbo(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(
@@ -197,23 +302,38 @@ def doc_to_text_igbo(doc):
     return text
 
 def doc_to_text_oromo(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(
@@ -224,23 +344,38 @@ def doc_to_text_oromo(doc):
     return text
 
 def doc_to_text_shona(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(
@@ -251,23 +386,38 @@ def doc_to_text_shona(doc):
     return text
 
 def doc_to_text_twi(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(
@@ -278,23 +428,38 @@ def doc_to_text_twi(doc):
     return text
 
 def doc_to_text_wolof(doc):
-    output = """Determine whether the following claim is supported by the given evidence.
+    output = """SYSTEM:
+                You are a helpful assistant for automated fact-checking. Your task is to analyze the claims based on evidence 
+
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, Determine whether the evidence Supports, Refutes, or provides Not_Enough_Information for the given claim.
 
 
-            Document:
-            {DOCUMENT}
+                "Veracity": "Support, Refute, Not_Enough_Information",
+                "Justification": "Detailed reasoning addressing clarity, relevance, consistency, and sufficiency of the evidence",
 
-            
-            Evidence:
-            {EVIDENCE}
+                Definitions for Veracity labels:
+                - Support: "The claim is accurate and there’s nothing significant missing."
+                - Refute: "The claim is inaccurate, contradicted by the evidence, or makes an incorrect assertion."
+                - Not_Enough_Information: "The evidence is insufficient, unrelated, or does not provide enough relevant information to determine whether the claim is true or false."
 
-            Claim:
-            {CLAIM}
+                Determine whether the claim is Supported, Refuted, or Not_Enough_Information based ONLY on the provided evidence.
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Document:
+                {DOCUMENT}
+
+                
+                Evidence:
+                {EVIDENCE}
+
+                Claim:
+                {CLAIM}
+
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
+
+                Answer (choose supportes, refutes or unrelated):
                 """
 
     text = output.format(

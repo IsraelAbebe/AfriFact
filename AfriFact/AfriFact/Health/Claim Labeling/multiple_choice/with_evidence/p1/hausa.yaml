@@ -1,0 +1,5 @@
+include: common
+doc_to_target: "{{class}}"
+doc_to_text: !function utils.doc_to_text_hausa
+doc_to_choice: !function utils.doc_to_choice
+task: hausa_labeling_choice_evidence_p1

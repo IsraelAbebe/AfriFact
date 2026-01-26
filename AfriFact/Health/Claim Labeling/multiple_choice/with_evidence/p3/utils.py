@@ -2,39 +2,44 @@ from lm_eval.utils import weighted_f1_score
 
 
 def doc_to_choice(doc):
-    choices = ['supports','refutes','unrelated']
+    choices = ['supports','refutes','Not_Enough_Information']
     return choices
 
 
 def doc_to_text_amharic(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -45,34 +50,39 @@ Constraints:
     return text
 
 def doc_to_text_english(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -83,34 +93,39 @@ Constraints:
     return text
 
 def doc_to_text_hausa(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -121,34 +136,39 @@ Constraints:
     return text
 
 def doc_to_text_swahili(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -159,34 +179,39 @@ Constraints:
     return text
 
 def doc_to_text_yoruba(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -197,34 +222,39 @@ Constraints:
     return text
 
 def doc_to_text_zulu(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -236,34 +266,39 @@ Constraints:
 
 
 def doc_to_text_igbo(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -274,34 +309,39 @@ Constraints:
     return text
 
 def doc_to_text_oromo(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -312,34 +352,39 @@ Constraints:
     return text
 
 def doc_to_text_shona(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -350,34 +395,39 @@ Constraints:
     return text
 
 def doc_to_text_twi(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -388,34 +438,39 @@ Constraints:
     return text
 
 def doc_to_text_wolof(doc):
-    output = """Multilingual Evidence-Centered Fact Verification
+    output = """SYSTEM:
+                You are a helpful assistant for Multilingual Evidence-Centered Fact Verification. Your task is to analyze the claims based with evidences
 
-Role:
-You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
+                USER:
+                You are an intelligent decision support system designed for automated fact-checking. Based only on the evidence provided below, determine whether the evidence Supports, Refutes, or provides Not Enough Information for the given claim.
+                
 
-Objective:
-Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+                Role:
+                You are an independent fact checker tasked with evaluating factual claims in linguistically diverse settings.
 
-Constraints:
-- Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
-- Do not use background knowledge, assumptions, or external sources.
-- If the evidence does not directly confirm or contradict the claim, choose "Not Enough Information (unrelated)".
+                Objective:
+                Determine the factual status of a claim by interpreting the provided evidence, which may appear in different languages or linguistic varieties, and deciding whether the evidence confirms the claim, contradicts it, or fails to address it.
+
+                Constraints:
+                - Base your judgment exclusively on the evidence provided, irrespective of language or linguistic variation.
+                - Do not use background knowledge, assumptions, or external sources.
+                - If the evidence does not directly confirm or contradict the claim, choose Not_Enough_Information.
 
 
-            Document:
-            {DOCUMENT}
+                Document:
+                {DOCUMENT}
 
-            
-            Evidence:
-            {EVIDENCE}
+                
+                Evidence:
+                {EVIDENCE}
 
-            Claim:
-            {CLAIM}
+                Claim:
+                {CLAIM}
 
-            Question:
-            Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
+                Question:
+                Based only on the evidence above, does the evidence Support, Refute, or provide Not_Enough_Information for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(

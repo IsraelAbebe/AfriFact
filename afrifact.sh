@@ -26,7 +26,14 @@ batch_size=5
 num_fewshot=0
 
 MODELS=( "meta-llama/Meta-Llama-3-70B-Instruct" "google/gemma-3-27b-it" "McGill-NLP/AfriqueQwen-14B" "McGill-NLP/AfriqueGemma-12B" )
-# "meta-llama/Llama-3.2-1B-Instruct" "google/gemma-3-1b-it"  "google/gemma-3-12b-it" "meta-llama/Llama-3.1-8B-Instruct" "CohereLabs/c4ai-command-r7b-12-2024" "CohereLabs/c4ai-command-r-v01")
+# "meta-llama/Llama-3.2-1B-Instruct" 
+# "google/gemma-3-1b-it" 
+# "google/gemma-3-12b-it"
+# "meta-llama/Llama-3.1-8B-Instruct" 
+# "CohereLabs/c4ai-command-r7b-12-2024" 
+# "CohereLabs/c4ai-command-r-v01"
+
+
 
 LANGUAGES="amharic,english,hausa,swahili,yoruba,zulu,igbo,oromo,shona,twi,wolof"
 
@@ -39,13 +46,13 @@ for MODEL_NAME in "${MODELS[@]}"; do
                 --model_args pretrained=$MODEL_NAME,parallelize=True \
                 --tasks $TASKS \
                 --batch_size ${batch_size} \
-                --output_path  afrifact_output/wihtout-evidence-$MODEL_NAME \
+                --output_path  afrifact_output/without-evidence/$MODEL_NAME \
                 --verbosity DEBUG \
                 --num_fewshot ${num_fewshot} \
                 --log_samples \
                 --apply_chat_template
 
-        cp -r afrifact_output/ /home/azime/AfriFact/.
+        cp -r afrifact_output/ /home/azime/localization-evaluation/.
         done
 done
 
@@ -58,13 +65,14 @@ for MODEL_NAME in "${MODELS[@]}"; do
                 --model_args pretrained=$MODEL_NAME,parallelize=True \
                 --tasks $TASKS \
                 --batch_size ${batch_size} \
-                --output_path  afrifact_output/evidence-$MODEL_NAME \
+                --output_path  afrifact_output/with-evidence/$MODEL_NAME \
                 --verbosity DEBUG \
                 --num_fewshot ${num_fewshot} \
                 --log_samples \
                 --apply_chat_template
-        cp -r afrifact_output/ /home/azime/AfriFact/.
+        cp -r afrifact_output/ /home/azime/localization-evaluation/.
         done
 done
+
 
 

@@ -1,0 +1,5 @@
+include: common
+doc_to_target: "{{class}}"
+doc_to_text: !function utils.doc_to_text_wolof
+doc_to_choice: !function utils.doc_to_choice
+task: wolof_labeling_choice_p3
