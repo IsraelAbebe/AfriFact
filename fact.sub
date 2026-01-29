@@ -1,5 +1,5 @@
 universe                = docker
-docker_image            = israelabebe/lmevalfactoryafrifact2:latest
+docker_image            = israelabebe/lmevalfactoryafrifact4:latest
 executable              = afrifact.sh
 output                  = test/test.$(ClusterId).$(ProcId).out
 error                   = test/test.$(ClusterId).$(ProcId).err
