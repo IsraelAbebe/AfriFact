@@ -9,7 +9,9 @@ when_to_transfer_output = ON_EXIT
 request_GPUs = 4
 request_CPUs = 128
 request_memory = 500G
-requirements = UidDomain == "cs.uni-saarland.de"  
+requirements = UidDomain == "cs.uni-saarland.de" 
+gpus_minimum_memory = 40000
+gpus_minimum_capability = 8.0 
 getenv = HOME
 +WantGPUHomeMounted = true
 queue 1
