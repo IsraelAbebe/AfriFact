@@ -110,7 +110,7 @@ def doc_to_text_hausa(doc):
             Question:
             Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+            Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -148,7 +148,7 @@ def doc_to_text_swahili(doc):
             Question:
             Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+            Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -186,7 +186,7 @@ def doc_to_text_yoruba(doc):
             Question:
             Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+            Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -224,7 +224,7 @@ def doc_to_text_zulu(doc):
             Question:
             Based only on the evidence above, does the evidence Support, Refute, or provide Not Enough Information (unrelated) for the claim?
 
-            Answer (choose supportes, refutes or unrelated):
+            Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(

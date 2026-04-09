@@ -1,0 +1,5 @@
+include: common
+dataset_name: shona_culture_news
+doc_to_target: "{{class}}"
+doc_to_text: !function utils.doc_to_text_shona
+task:  afrifact_culture_news_gen_shona_labeling_choice_evidence_p2

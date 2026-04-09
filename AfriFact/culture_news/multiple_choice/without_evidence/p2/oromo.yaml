@@ -1,0 +1,6 @@
+include: common
+dataset_name: oromo_culture_news
+doc_to_target: "{{class}}"
+doc_to_text: !function utils.doc_to_text_oromo
+doc_to_choice: !function utils.doc_to_choice
+task:  afrifact_culture_news_oromo_labeling_choice_p2

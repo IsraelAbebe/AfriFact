@@ -1,0 +1,5 @@
+include: common
+dataset_name: zulu_culture_news
+doc_to_target: "{{class}}"
+doc_to_text: !function utils.doc_to_text_zulu
+task:  afrifact_culture_news_gen_zulu_labeling_choice_p1

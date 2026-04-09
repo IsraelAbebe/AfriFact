@@ -1,27 +1,3 @@
-cp -r /home/azime/localization-evaluation/ .
-cd localization-evaluation/
-
-# export PATH="$HOME/.local/bin:$PATH"
-
-
-new_devices=""
-IFS=',' read -ra my_array <<< "$CUDA_VISIBLE_DEVICES"
-for id in ${my_array[@]};
-do
-    new_devices=${new_devices}`nvidia-smi -L | grep $id | sed -E "s/^GPU ([0-9]+):.*$/\1/"`,
-done
-export CUDA_VISIBLE_DEVICES=${new_devices%?}
-echo "now: CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES}"
-
-export DISABLE_VERSION_CHECK=1
-
-
-
-export HUGGINGFACE_TOKEN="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"
-
-hf auth login --token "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" --add-to-git-credential
-
-
 batch_size=1
 FEWSHOTS=( 0 5 )
 

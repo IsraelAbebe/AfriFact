@@ -1,0 +1,5 @@
+include: common
+dataset_name: english_culture_news
+doc_to_text: !function utils.doc_to_text_english
+doc_to_target: !function utils.doc_to_target_english
+task:  afrifact_culture_news_english_extraction_generation_p1

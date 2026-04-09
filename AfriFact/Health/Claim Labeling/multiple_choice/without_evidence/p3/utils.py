@@ -30,6 +30,8 @@ def doc_to_text_amharic(doc):
                 {DOCUMENT}
 
                 
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}
@@ -70,6 +72,8 @@ def doc_to_text_english(doc):
                 {DOCUMENT}
 
                 
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}
@@ -110,6 +114,8 @@ def doc_to_text_hausa(doc):
                 {DOCUMENT}
 
                 
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}
@@ -150,6 +156,8 @@ def doc_to_text_swahili(doc):
                 {DOCUMENT}
 
                 
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}
@@ -190,6 +198,8 @@ def doc_to_text_yoruba(doc):
                 {DOCUMENT}
 
                 
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}
@@ -230,6 +240,8 @@ def doc_to_text_zulu(doc):
                 {DOCUMENT}
 
                 
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}
@@ -271,6 +283,8 @@ def doc_to_text_igbo(doc):
                 {DOCUMENT}
 
                 
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}
@@ -311,6 +325,8 @@ def doc_to_text_oromo(doc):
                 {DOCUMENT}
 
                 
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}
@@ -351,7 +367,8 @@ def doc_to_text_shona(doc):
                 {DOCUMENT}
 
                 
-                
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}
@@ -392,6 +409,8 @@ def doc_to_text_twi(doc):
                 {DOCUMENT}
 
                 
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}
@@ -432,6 +451,8 @@ def doc_to_text_wolof(doc):
                 {DOCUMENT}
 
                 
+                Evidence:
+                {EVIDENCE}
 
                 Claim:
                 {CLAIM}

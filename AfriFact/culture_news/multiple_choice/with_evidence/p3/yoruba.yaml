@@ -1,0 +1,6 @@
+include: common
+dataset_name: yoruba_culture_news
+doc_to_target: "{{class}}"
+doc_to_text: !function utils.doc_to_text_yoruba
+doc_to_choice: !function utils.doc_to_choice
+task:  afrifact_culture_news_yoruba_labeling_choice_evidence_p3

@@ -1,0 +1,5 @@
+include: common
+dataset_name: hausa_culture_news
+doc_to_text: !function utils.doc_to_text_hausa
+doc_to_target: !function utils.doc_to_target_hausa
+task:  afrifact_culture_news_hausa_extraction_generation_p1

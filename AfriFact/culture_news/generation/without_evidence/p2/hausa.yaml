@@ -1,0 +1,5 @@
+include: common
+dataset_name: hausa_culture_news
+doc_to_target: "{{class}}"
+doc_to_text: !function utils.doc_to_text_hausa
+task:  afrifact_culture_news_gen_hausa_labeling_choice_p2

@@ -1,0 +1,5 @@
+include: common
+dataset_name: english_culture_news
+doc_to_target: "{{class}}"
+doc_to_text: !function utils.doc_to_text_english
+task:  afrifact_culture_news_gen_english_labeling_choice_p3

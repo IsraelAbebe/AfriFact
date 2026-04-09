@@ -1,0 +1,5 @@
+include: common
+dataset_name: swahili_culture_news
+doc_to_text: !function utils.doc_to_text_swahili
+doc_to_target: !function utils.doc_to_target_swahili
+task:  afrifact_culture_news_swahili_extraction_generation_p1

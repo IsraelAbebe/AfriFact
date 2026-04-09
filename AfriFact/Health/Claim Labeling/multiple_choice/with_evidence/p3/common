@@ -1,4 +1,4 @@
-dataset_path: israel/AfriFact-Health
+dataset_path: masakhane/AfrIFact
 dataset_name: null
 output_type: multiple_choice
 test_split: test

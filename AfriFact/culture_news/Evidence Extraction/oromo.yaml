@@ -1,0 +1,5 @@
+include: common
+dataset_name: oromo_culture_news
+doc_to_text: !function utils.doc_to_text_oromo
+doc_to_target: !function utils.doc_to_target_oromo
+task:  afrifact_culture_news_oromo_extraction_generation_p1

@@ -1,0 +1,6 @@
+include: common
+dataset_name: wolof_culture_news
+doc_to_target: "{{class}}"
+doc_to_text: !function utils.doc_to_text_wolof
+doc_to_choice: !function utils.doc_to_choice
+task:  afrifact_culture_news_wolof_labeling_choice_p3

@@ -34,7 +34,7 @@ def doc_to_text_amharic(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
     
     
@@ -76,7 +76,7 @@ def doc_to_text_english(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -113,7 +113,7 @@ def doc_to_text_hausa(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -150,7 +150,7 @@ def doc_to_text_swahili(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -187,7 +187,7 @@ def doc_to_text_yoruba(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -224,7 +224,7 @@ def doc_to_text_zulu(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -262,7 +262,7 @@ def doc_to_text_igbo(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -299,7 +299,7 @@ def doc_to_text_oromo(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -336,7 +336,7 @@ def doc_to_text_shona(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -373,7 +373,7 @@ def doc_to_text_twi(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(
@@ -410,7 +410,7 @@ def doc_to_text_wolof(doc):
                 Question:
                 Based only on the evidence above, does the evidence Support, Refute, or Not_Enough_Information for the claim?
 
-                Answer (choose supportes, refutes or unrelated):
+                Answer (choose supportes, refutes or Not_Enough_Information):
                 """
 
     text = output.format(

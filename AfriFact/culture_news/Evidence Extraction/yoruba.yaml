@@ -1,0 +1,5 @@
+include: common
+dataset_name: yoruba_culture_news
+doc_to_text: !function utils.doc_to_text_yoruba
+doc_to_target: !function utils.doc_to_target_yoruba
+task:  afrifact_culture_news_yoruba_extraction_generation_p1

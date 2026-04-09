@@ -1,0 +1,5 @@
+include: common
+dataset_name: igbo_culture_news
+doc_to_target: "{{class}}"
+doc_to_text: !function utils.doc_to_text_igbo
+task:  afrifact_culture_news_gen_igbo_labeling_choice_evidence_p2
