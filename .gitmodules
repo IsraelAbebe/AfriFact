@@ -1,0 +1,3 @@
+[submodule "AfriFact_Evidence_Extraction"]
+	path = AfriFact_Evidence_Extraction
+	url = https://github.com/IsraelAbebe/AfriFact_Evidence_Extraction
