@@ -1,3 +1,6 @@
 [submodule "AfriFact_Evidence_Extraction"]
 	path = AfriFact_Evidence_Extraction
 	url = https://github.com/IsraelAbebe/AfriFact_Evidence_Extraction
+[submodule "afri-fact-retrieval"]
+	path = afri-fact-retrieval
+	url = https://github.com/crystina-z/afri-fact-retrieval
